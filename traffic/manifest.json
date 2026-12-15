@@ -1,0 +1,14 @@
+{
+  "first_timestamp": "2026-12-14_20",
+  "last_timestamp": "2026-12-14_20",
+  "timezone": "UTC",
+  "hours": 1,
+  "maximum_hours": 1440,
+  "available_timestamps": [
+    "2026-12-14_20"
+  ],
+  "encoding": "gzip+3bit_bitplanes",
+  "null_value": 0,
+  "tile_url": "traffic/{z}/{x}/{y}.bin",
+  "geometry_version": "298e57cb2082132a5d9eaba0b5168f2927f7fdf1"
+}
