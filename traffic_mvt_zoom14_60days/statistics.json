@@ -1,0 +1,112 @@
+[
+  {
+    "zoom": 5,
+    "segment_length_m": 2000,
+    "observed_segments": 1981,
+    "tiles": 1,
+    "max_features": 1437,
+    "max_bytes": 744222,
+    "max_gzip_bytes": 180068,
+    "total_bytes": 744222,
+    "total_gzip_bytes": 180068
+  },
+  {
+    "zoom": 6,
+    "segment_length_m": 1500,
+    "observed_segments": 4518,
+    "tiles": 1,
+    "max_features": 3609,
+    "max_bytes": 1869824,
+    "max_gzip_bytes": 502637,
+    "total_bytes": 1869824,
+    "total_gzip_bytes": 502637
+  },
+  {
+    "zoom": 7,
+    "segment_length_m": 1500,
+    "observed_segments": 4518,
+    "tiles": 1,
+    "max_features": 4081,
+    "max_bytes": 2115003,
+    "max_gzip_bytes": 596993,
+    "total_bytes": 2115003,
+    "total_gzip_bytes": 596993
+  },
+  {
+    "zoom": 8,
+    "segment_length_m": 1000,
+    "observed_segments": 8366,
+    "tiles": 1,
+    "max_features": 7962,
+    "max_bytes": 4136495,
+    "max_gzip_bytes": 1250235,
+    "total_bytes": 4136495,
+    "total_gzip_bytes": 1250235
+  },
+  {
+    "zoom": 9,
+    "segment_length_m": 750,
+    "observed_segments": 8862,
+    "tiles": 2,
+    "max_features": 7044,
+    "max_bytes": 3667200,
+    "max_gzip_bytes": 1137277,
+    "total_bytes": 4886080,
+    "total_gzip_bytes": 1500293
+  },
+  {
+    "zoom": 10,
+    "segment_length_m": 750,
+    "observed_segments": 13177,
+    "tiles": 4,
+    "max_features": 7576,
+    "max_bytes": 3949124,
+    "max_gzip_bytes": 1250062,
+    "total_bytes": 7973348,
+    "total_gzip_bytes": 2523838
+  },
+  {
+    "zoom": 11,
+    "segment_length_m": 600,
+    "observed_segments": 15645,
+    "tiles": 9,
+    "max_features": 7849,
+    "max_bytes": 4097036,
+    "max_gzip_bytes": 1321404,
+    "total_bytes": 9077265,
+    "total_gzip_bytes": 2929908
+  },
+  {
+    "zoom": 12,
+    "segment_length_m": 200,
+    "observed_segments": 26432,
+    "tiles": 22,
+    "max_features": 4145,
+    "max_bytes": 2162835,
+    "max_gzip_bytes": 720491,
+    "total_bytes": 15210208,
+    "total_gzip_bytes": 5029162
+  },
+  {
+    "zoom": 13,
+    "segment_length_m": 100,
+    "observed_segments": 42836,
+    "tiles": 60,
+    "max_features": 1767,
+    "max_bytes": 920803,
+    "max_gzip_bytes": 321360,
+    "total_bytes": 24659623,
+    "total_gzip_bytes": 8568524
+  },
+  {
+    "zoom": 14,
+    "segment_length_m": 10,
+    "observed_segments": 328299,
+    "tiles": 199,
+    "max_features": 4155,
+    "max_bytes": 2161939,
+    "max_gzip_bytes": 876997,
+    "total_bytes": 185386244,
+    "total_gzip_bytes": 74239980
+  }
+]
